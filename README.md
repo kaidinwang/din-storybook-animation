@@ -34,3 +34,9 @@
 不適用：真人實拍剪輯、需保真形狀的產品廣告。
 
 
+## 紅線（重要）
+- 必須用 AI 影片生成工具把每一頁「重新生成」成會動的動畫，角色真的走路、做表情、演故事；翻拍照片不可直接當畫面。
+- 禁止只用照片推拉搖移、淡入淡出、加特效冒充動畫，那叫照片幻燈片，不合格。
+- 工具要求：影片生成（Muse 影片生成、Runway、Kling、Pika 等）＋ TTS 配音 ＋ FFmpeg 剪接。沒有影片生成工具時，必須先明說做不到真正動畫，讓使用者決定，不可默默降級。
+- 每段 Prompt 模板：16:9 full-frame animated storybook scene, flat-color pastel style matching the reference page, characters actually move and act out the story, no text, no subtitles, no watermark, cheerful children's music（附該頁照片當風格參考）
+- 品質門檻：抽幀檢查角色真的在動、滿版、字幕跟配音一致；不合格重生該段。
