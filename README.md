@@ -13,6 +13,9 @@
 
 - **共通步驟＋注意事項**（兩條路線都先讀）：[shared/SKILL.md](shared/SKILL.md)。拆書頁、配音稿、配音、配音對齊、字幕、合成、自查、交付、版權，附可直接用的腳本（`shared/scripts/`）。
 - **程式碼路線**：[Din 黏土定格（程式碼版）](code-route/din-clay-stopmotion/SKILL.md)。圓胖黏土、指紋壓痕、12fps 定格、華麗走動版（角色走進場、跳、歡呼，鏡頭推移、景深、燈串、彩帶、下雪），對應畫風 18。
+
+![Din 黏土定格（程式碼版）範例畫面](code-route/din-clay-stopmotion/example.jpg)
+
 - 50 種畫風都可以走 AI 生影片路線；程式碼路線目前做好黏土定格，之後再補其他畫風。
 
 ## 用法（AI 生影片路線）
