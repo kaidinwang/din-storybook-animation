@@ -24,9 +24,15 @@ for k in range(8):
 for x, c, rc in ((-13.5, 'red', 'yellow'), (-12, 'blue', 'white'), (14.5, 'purple', 'yellow')):
     present(x, 2.5, 1.1, c, rc)
 
-# 2. 角色：數量、帽色、配件照原書（這裡用 5 個小角色＋2 個大人當示範）
+# 2. 角色：數量、顏色、配件照原書；這裡用 5 個原創小角色＋2 個大人當示範
+for name, hexc in (('peach', '#F4A98A'), ('mint', '#9FD8B8'), ('sky2', '#9CC3EC'),
+                   ('lilac', '#C3A8E4'), ('butter', '#F6D57A'), ('nose', '#E9806A'),
+                   ('bear', '#C99A6E')):
+    add_color(name, hexc)
 hats = hat_set()
-kids = buddies([0] * 5, 0, hats=hats)
+bodies = ['peach', 'mint', 'butter', 'sky2', 'lilac']
+kids = [round_buddy(0, 0, 0, hats[i], s=1.05, body=bodies[i], beak='nose', name=f'buddy{i}')
+        for i in range(5)]
 seat = [(-5.6, -2.4), (-2.8, -3.0), (0, -3.2), (2.8, -3.0), (5.6, -2.4)]   # 每隻至少隔 2.8，才不會黏在一起
 for i, b in enumerate(kids):
     start = (-16 - i * 2.9, -3.0)
@@ -36,8 +42,8 @@ for i, b in enumerate(kids):
     animate(b, NF, keys,
             hopf=bounce(5.2 + 0.1 * i, 0.45, 1.6, ph=i),  # 歡呼時跳
             armf=cheer(5.2 + 0.1 * i, ph=i), ph=i)
-mom = grownup(-9.5, 1.8, 0, headwrap='pink', apron='red')
-dad = grownup(9.5, 1.8, 0, comb='red', sweater='dgreen')
+mom = grownup(-9.5, 1.8, 0, body='bear', sweater='pink', apron='cream')
+dad = grownup(9.5, 1.8, 0, body='bear', sweater='blue')
 animate(mom, NF, [(0, -9.5, 1.8, 20)], armf=cheer(5.4), hopf=bounce(5.4, 0.15, 1.2))
 animate(dad, NF, [(0, 9.5, 1.8, -20)], armf=cheer(5.5), hopf=bounce(5.5, 0.15, 1.2))
 

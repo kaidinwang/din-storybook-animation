@@ -8,4 +8,6 @@
 |---|---|---|
 | Din 黏土定格（對應畫風 18） | [din-clay-stopmotion](din-clay-stopmotion/SKILL.md) | Blender＋Python（Cycles 算圖）、skia、ffmpeg |
 
+![Din 黏土定格範例畫面](din-clay-stopmotion/example.jpg)
+
 之後要加其他畫風，一個畫風一個資料夾：`SKILL.md`＋`lib/`（共用函式）＋`templates/`（場景範本）。

@@ -8,7 +8,7 @@ description: Animate 《小雞過耶誕節》-style picture books in the locked 
 ## 畫風鎖定（跟 Zoology 路線分開，不混用）
 - 細緻水彩耶誕風：溫暖燈光、場景畫滿（市集／雪地／大餐桌都豐富）、細邊線條、16:9 滿版。
 - Prompt 關鍵字：`detailed watercolor Christmas storybook, warm festive light, full painted background, fine delicate outlines, NOT realistic, NOT 3D, no text, no watermark`
-- 定版參考：16 頁定版圖（本倉庫 chick-christmas-style/reference/），每段生成附對應頁定版圖。
+- 定版參考：16 頁定版圖不放公開 repo（畫的是原書角色）；每段生成前跟 Din 要對應頁的定版圖附上。
 
 ## 角色規格（逐段數數量、對顏色）
 - 小雞恰好 5 隻，帽子／配件顏色：紅、綠、藍、紫、黃各一隻。
